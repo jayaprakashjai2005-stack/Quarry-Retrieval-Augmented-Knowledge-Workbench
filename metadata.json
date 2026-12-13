@@ -1,0 +1,6 @@
+{
+  "name": "Quarry — Retrieval-Augmented Knowledge Workbench",
+  "description": "Document ingestion, vector embedding, hybrid retrieval inspection, and citation-grounded synthesis workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
